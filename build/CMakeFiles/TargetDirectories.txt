@@ -1,0 +1,3 @@
+/Users/sinicynaleksej/ZooRepo/build/CMakeFiles/ZooApp.dir
+/Users/sinicynaleksej/ZooRepo/build/CMakeFiles/edit_cache.dir
+/Users/sinicynaleksej/ZooRepo/build/CMakeFiles/rebuild_cache.dir
